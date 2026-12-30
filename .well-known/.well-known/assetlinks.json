@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.animatedcinema.paintstudio",
+        "sha256_cert_fingerprints": ["C8:FC:CD:ED:1F:5C:31:15:AC:87:8D:63:1F:A0:DC:29:2D:5D:39:C0:AA:45:8F:F3:E7:73:C9:2B:F3:00:0F:3E"]
+      }
+    }]
